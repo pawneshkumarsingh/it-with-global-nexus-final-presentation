@@ -1,2 +1,3 @@
-# it-with-global-nexus-final-presentation
-Exported from Caffeine project: it with Global Nexus Final Presentation.
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`
